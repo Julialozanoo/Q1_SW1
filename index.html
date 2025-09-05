@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Seatwork 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: antiquewhite;
+        }
+        div {
+            color: #333;
+            text-align: center;
+            margin: 20px 0;
+        }
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        th, td {
+            border: 2px solid #333;
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: pink;
+            color: white;
+        }
+        .header {
+            background-color: pink;
+        }
+    </style>
+</head> 
+
+<body>
+    <!-- PyScript will insert content here -->
+    <div id="container1">
+        <div class="header">
+            <h1 class="text-center" id="rest-name"></h1>
+            <p class="text-center" id="owner-name"></p>
+            <p class="text-center" id="year-established"></p>
+        </div>
+
+        <div class="menu mt-3">
+            <table class="tablet mt-6 table-hover">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td id="row1col1"></td>
+                        <td id="row1col2"></td>
+                    </tr>
+                    <tr>
+                        <td id="row2col1"></td>
+                        <td id="row2col2"></td>
+                    </tr>
+                    <tr>
+                        <td id="row3col1"></td>
+                        <td id="row3col2"></td>
+                    </tr>
+                    <tr>
+                        <td id="row4col1"></td>
+                        <td id="row4col2"></td>
+                    </tr>
+                    <tr>
+                        <td id="row5col1"></td>
+                        <td id="row5col2"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Load Python file -->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
